@@ -20,6 +20,6 @@ Compare the result with the matching line in `SHA256SUMS.txt`.
 
 ## Updates and support
 
-This repository contains release files only. For installation help or a release issue, please open an issue in the private support channel provided with the pilot.
+This repository contains release files only. For installation help, contact the private support channel provided with the pilot.
 
 Tidewater stores your library locally on your Mac.
